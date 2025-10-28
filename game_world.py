@@ -1,5 +1,6 @@
 # world [0] = 가장 낮은 계층 layer
 # world [1] = 그 위에 있는 계층 layer
+# world [2] = 가장 위에 있는 계층 layer
 
 world = [[], [], []]
 
