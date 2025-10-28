@@ -2,7 +2,7 @@ from pico2d import *
 
 import game_world
 from boy import Boy
-from grass import Grass
+from grass import Grass, Ground
 
 
 # Game object class here
@@ -26,10 +26,13 @@ def reset_world():
 
     grass = Grass()
     game_world.add_object(grass, 0)
-    game_world.add_object(grass, 2)
 
     boy = Boy()
     game_world.add_object(boy, 1)
+
+    ground = Ground()
+    game_world.add_object(ground, 2)
+
 
 
 def update_world():
